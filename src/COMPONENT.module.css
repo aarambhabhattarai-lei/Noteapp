@@ -1,0 +1,187 @@
+/* Layout Wrapper */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #1e293b;
+}
+
+/* Navbar Layout */
+.navbar {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.nav-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  background: linear-gradient(45deg, #3b82f6, #10b981);
+  -webkit-text-fill-color: transparent;
+}
+
+.task-counter {
+  font-size: 0.875rem;
+  background-color: #1e293b;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  color: #94a3b8;
+}
+
+/* Base Main Area */
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+}
+
+.todo-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  padding: 2.5rem;
+}
+
+/* Your Original Class Hooks */
+.to-do-list h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  letter-spacing: -0.025em;
+}
+
+/* Input Fields */
+.todo-card input[type="text"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+  margin-bottom: 1rem;
+}
+
+.todo-card input[type="text"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Original Add Button Class */
+.add-button {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.add-button:hover {
+  background-color: #2563eb;
+}
+
+/* Layout for Task Items */
+.todo-card ol {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-card li {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.todo-card li:last-child {
+  border-bottom: none;
+}
+
+.text {
+  flex-grow: 1;
+  font-weight: 500;
+  word-break: break-word;
+  color: #334155;
+  padding-right: 1rem;
+}
+
+/* Action Buttons Classes */
+.delete-button,
+.move-button {
+  border: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-left: 4px;
+  transition: all 0.2s;
+}
+
+.move-button {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.move-button:hover:not(:disabled) {
+  background-color: #e2e8f0;
+}
+
+.move-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.delete-button {
+  background-color: #fee2e2;
+  color: #ef4444;
+}
+
+.delete-button:hover {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* App Fallbacks */
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #94a3b8;
+  border: 2px dashed #e2e8f0;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.footer {
+  background-color: #0f172a;
+  color: #64748b;
+  text-align: center;
+  padding: 1.25rem;
+  border-top: 1px solid #1e293b;
+}
